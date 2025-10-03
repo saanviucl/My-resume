@@ -1,0 +1,20 @@
+import type { Config } from 'tailwindcss'
+const config: Config = {
+  darkMode: ["class"],
+  content: [
+    "./app/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        background: "hsl(0 0% 100%)",
+        foreground: "hsl(240 10% 3.9%)",
+        muted: { DEFAULT: "hsl(240 4.8% 95.9%)", foreground: "hsl(240 3.8% 46.1%)" },
+        border: "hsl(240 5.9% 90%)",
+      },
+    },
+  },
+  plugins: [],
+}
+export default config
